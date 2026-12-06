@@ -1,0 +1,151 @@
+Order_ID,Order_Date,City,Product,Category,Quantity,Unit_Price_INR,Discount_Rate,Sales_INR
+ORD0001,2026-02-09,Madurai,Monitor,Computers,4,12860.64,0.05,48870.41
+ORD0002,2026-02-16,Chennai,Mouse,Accessories,1,683.95,0.1,615.55
+ORD0003,2026-02-03,Coimbatore,Headphones,Accessories,3,1953.64,0.05,5567.86
+ORD0004,2026-03-21,Chennai,Headphones,Accessories,5,1701.81,0.05,8083.58
+ORD0005,2026-02-26,Chennai,Mouse,Accessories,2,683.55,0.0,1367.1
+ORD0006,2026-02-02,Coimbatore,Mouse,Accessories,5,686.19,0.0,3430.95
+ORD0007,2026-01-14,Madurai,Laptop,Computers,3,67379.64,0.1,181925.02
+ORD0008,2026-03-13,Chennai,Mobile Phone,Mobiles,5,21430.02,0.05,101792.61
+ORD0009,2026-02-12,Salem,Mobile Phone,Mobiles,4,20798.4,0.05,79033.92
+ORD0010,2026-03-11,Salem,Mouse,Accessories,3,676.03,0.0,2028.1
+ORD0011,2026-02-04,Trichy,Monitor,Computers,5,11491.99,0.05,54586.94
+ORD0012,2026-03-12,Trichy,Mobile Phone,Mobiles,1,19832.39,0.1,17849.15
+ORD0013,2026-03-12,Chennai,Monitor,Computers,2,11901.4,0.05,22612.66
+ORD0014,2026-03-18,Coimbatore,Laptop,Computers,1,67189.24,0.05,63829.78
+ORD0015,2026-02-27,Trichy,Monitor,Computers,3,12128.59,0.05,34566.48
+ORD0016,2026-01-25,Coimbatore,Laptop,Computers,2,64177.33,0.0,128354.65
+ORD0017,2026-01-22,Salem,Mouse,Accessories,1,592.58,0.0,592.58
+ORD0018,2026-03-31,Trichy,Keyboard,Accessories,2,1213.69,0.1,2184.64
+ORD0019,2026-03-15,Chennai,Headphones,Accessories,3,1680.11,0.0,5040.33
+ORD0020,2026-03-23,Coimbatore,Monitor,Computers,1,11908.51,0.0,11908.51
+ORD0021,2026-03-04,Madurai,Mobile Phone,Mobiles,3,21763.09,0.0,65289.26
+ORD0022,2026-01-31,Chennai,Keyboard,Accessories,2,1166.84,0.0,2333.67
+ORD0023,2026-03-23,Trichy,Mouse,Accessories,2,675.96,0.0,1351.92
+ORD0024,2026-03-08,Madurai,Monitor,Computers,5,12520.54,0.0,62602.68
+ORD0025,2026-03-23,Trichy,Laptop,Computers,3,64425.09,0.0,193275.28
+ORD0026,2026-01-02,Trichy,Keyboard,Accessories,2,1122.43,0.1,2020.37
+ORD0027,2026-02-08,Chennai,Monitor,Computers,4,12305.54,0.05,46761.06
+ORD0028,2026-01-17,Coimbatore,Laptop,Computers,4,63905.5,0.0,255621.98
+ORD0029,2026-01-14,Trichy,Mobile Phone,Mobiles,4,20254.97,0.05,76968.9
+ORD0030,2026-02-25,Coimbatore,Mouse,Accessories,1,660.54,0.0,660.54
+ORD0031,2026-03-28,Chennai,Laptop,Computers,1,64769.94,0.1,58292.95
+ORD0032,2026-01-15,Coimbatore,Headphones,Accessories,1,1796.65,0.15,1527.16
+ORD0033,2026-01-25,Salem,Headphones,Accessories,5,1739.36,0.05,8261.98
+ORD0034,2026-02-18,Chennai,Laptop,Computers,3,69241.8,0.1,186952.85
+ORD0035,2026-01-10,Madurai,Keyboard,Accessories,2,1241.34,0.0,2482.68
+ORD0036,2026-02-25,Salem,Monitor,Computers,4,12644.75,0.0,50579.02
+ORD0037,2026-01-04,Madurai,Mobile Phone,Mobiles,2,22241.35,0.0,44482.7
+ORD0038,2026-02-27,Madurai,Monitor,Computers,5,11561.13,0.15,49134.82
+ORD0039,2026-01-24,Coimbatore,Headphones,Accessories,5,1956.98,0.0,9784.88
+ORD0040,2026-01-09,Trichy,Headphones,Accessories,1,1977.26,0.1,1779.53
+ORD0041,2026-03-22,Chennai,Mouse,Accessories,2,652.45,0.0,1304.9
+ORD0042,2026-03-08,Trichy,Keyboard,Accessories,4,1169.68,0.0,4678.71
+ORD0043,2026-03-26,Chennai,Mobile Phone,Mobiles,1,20860.27,0.0,20860.27
+ORD0044,2026-03-06,Salem,Mobile Phone,Mobiles,5,20588.78,0.05,97796.71
+ORD0045,2026-01-28,Coimbatore,Mobile Phone,Mobiles,2,23220.58,0.15,39474.99
+ORD0046,2026-01-26,Chennai,Mobile Phone,Mobiles,3,19861.32,0.0,59583.96
+ORD0047,2026-01-11,Trichy,Keyboard,Accessories,5,1201.52,0.05,5707.22
+ORD0048,2026-01-08,Trichy,Mobile Phone,Mobiles,3,23338.15,0.1,63013.0
+ORD0049,2026-01-12,Salem,Mobile Phone,Mobiles,3,23881.28,0.0,71643.83
+ORD0050,2026-02-16,Madurai,Headphones,Accessories,2,1858.63,0.15,3159.67
+ORD0051,2026-01-03,Salem,Mouse,Accessories,3,657.18,0.05,1872.95
+ORD0052,2026-01-15,Coimbatore,Mobile Phone,Mobiles,1,21644.1,0.15,18397.49
+ORD0053,2026-03-14,Salem,Mouse,Accessories,4,645.76,0.1,2324.73
+ORD0054,2026-02-11,Madurai,Laptop,Computers,1,69282.57,0.1,62354.31
+ORD0055,2026-02-24,Madurai,Headphones,Accessories,4,1932.39,0.05,7343.07
+ORD0056,2026-03-28,Salem,Headphones,Accessories,3,1773.32,0.05,5053.96
+ORD0057,2026-01-23,Salem,Headphones,Accessories,3,1705.2,0.1,4604.04
+ORD0058,2026-02-02,Chennai,Laptop,Computers,5,59365.27,0.05,281985.01
+ORD0059,2026-01-28,Coimbatore,Mouse,Accessories,2,603.7,0.15,1026.3
+ORD0060,2026-02-18,Chennai,Mobile Phone,Mobiles,1,20475.9,0.0,20475.9
+ORD0061,2026-01-16,Coimbatore,Laptop,Computers,1,59193.97,0.05,56234.27
+ORD0062,2026-03-08,Salem,Headphones,Accessories,4,1734.48,0.05,6591.01
+ORD0063,2026-01-04,Madurai,Mouse,Accessories,3,608.59,0.0,1825.78
+ORD0064,2026-01-01,Madurai,Keyboard,Accessories,2,1179.9,0.0,2359.81
+ORD0065,2026-01-10,Coimbatore,Headphones,Accessories,5,1920.05,0.0,9600.23
+ORD0066,2026-01-22,Salem,Laptop,Computers,5,69466.47,0.15,295232.52
+ORD0067,2026-03-12,Trichy,Monitor,Computers,3,12341.96,0.1,33323.29
+ORD0068,2026-03-17,Coimbatore,Headphones,Accessories,1,1805.12,0.1,1624.61
+ORD0069,2026-02-27,Coimbatore,Headphones,Accessories,4,1715.93,0.0,6863.71
+ORD0070,2026-02-15,Madurai,Headphones,Accessories,3,1703.73,0.0,5111.18
+ORD0071,2026-02-04,Trichy,Mobile Phone,Mobiles,3,22817.27,0.0,68451.81
+ORD0072,2026-02-11,Coimbatore,Mouse,Accessories,5,647.52,0.0,3237.59
+ORD0073,2026-02-28,Trichy,Mouse,Accessories,3,689.57,0.05,1965.28
+ORD0074,2026-02-23,Trichy,Mobile Phone,Mobiles,4,23033.53,0.0,92134.12
+ORD0075,2026-01-12,Trichy,Mouse,Accessories,5,664.87,0.0,3324.35
+ORD0076,2026-03-28,Salem,Laptop,Computers,4,70667.22,0.0,282668.87
+ORD0077,2026-02-23,Salem,Monitor,Computers,3,12678.3,0.1,34231.4
+ORD0078,2026-02-16,Trichy,Mobile Phone,Mobiles,5,22396.33,0.0,111981.67
+ORD0079,2026-02-20,Trichy,Mobile Phone,Mobiles,1,22318.69,0.05,21202.76
+ORD0080,2026-01-22,Coimbatore,Monitor,Computers,3,12718.19,0.05,36246.83
+ORD0081,2026-01-11,Coimbatore,Mouse,Accessories,5,600.22,0.0,3001.12
+ORD0082,2026-03-07,Madurai,Headphones,Accessories,4,1898.76,0.05,7215.27
+ORD0083,2026-03-10,Coimbatore,Mouse,Accessories,5,620.17,0.0,3100.85
+ORD0084,2026-02-19,Coimbatore,Mobile Phone,Mobiles,2,20450.25,0.15,34765.42
+ORD0085,2026-03-07,Madurai,Headphones,Accessories,1,1819.08,0.15,1546.22
+ORD0086,2026-01-01,Trichy,Headphones,Accessories,4,1755.49,0.15,5968.66
+ORD0087,2026-01-11,Chennai,Mouse,Accessories,3,695.57,0.05,1982.37
+ORD0088,2026-01-09,Coimbatore,Keyboard,Accessories,1,1244.66,0.0,1244.66
+ORD0089,2026-01-27,Chennai,Mouse,Accessories,3,644.61,0.0,1933.83
+ORD0090,2026-02-05,Salem,Mouse,Accessories,2,686.57,0.0,1373.14
+ORD0091,2026-01-26,Trichy,Mouse,Accessories,4,693.8,0.0,2775.19
+ORD0092,2026-03-03,Salem,Keyboard,Accessories,5,1236.03,0.0,6180.15
+ORD0093,2026-01-22,Salem,Laptop,Computers,2,60359.28,0.1,108646.71
+ORD0094,2026-01-01,Chennai,Mouse,Accessories,1,670.31,0.0,670.31
+ORD0095,2026-02-24,Madurai,Laptop,Computers,5,68919.26,0.0,344596.32
+ORD0096,2026-01-11,Trichy,Laptop,Computers,5,68912.53,0.15,292878.25
+ORD0097,2026-03-17,Chennai,Keyboard,Accessories,5,1089.64,0.0,5448.18
+ORD0098,2026-01-08,Salem,Headphones,Accessories,1,1888.27,0.05,1793.85
+ORD0099,2026-03-08,Chennai,Mobile Phone,Mobiles,5,20649.38,0.0,103246.91
+ORD0100,2026-01-07,Trichy,Mouse,Accessories,4,664.5,0.0,2658.0
+ORD0101,2026-03-21,Madurai,Laptop,Computers,2,67724.52,0.0,135449.04
+ORD0102,2026-02-18,Trichy,Mobile Phone,Mobiles,1,24112.12,0.05,22906.51
+ORD0103,2026-02-21,Coimbatore,Keyboard,Accessories,5,1114.83,0.15,4738.03
+ORD0104,2026-02-09,Salem,Keyboard,Accessories,2,1247.95,0.05,2371.1
+ORD0105,2026-02-15,Chennai,Mobile Phone,Mobiles,3,21577.75,0.05,61496.59
+ORD0106,2026-02-25,Coimbatore,Mobile Phone,Mobiles,1,21023.53,0.0,21023.53
+ORD0107,2026-02-27,Salem,Keyboard,Accessories,3,1178.83,0.0,3536.5
+ORD0108,2026-01-27,Coimbatore,Keyboard,Accessories,2,1156.09,0.0,2312.18
+ORD0109,2026-01-21,Coimbatore,Headphones,Accessories,1,1826.08,0.05,1734.78
+ORD0110,2026-01-23,Trichy,Keyboard,Accessories,4,1236.58,0.0,4946.34
+ORD0111,2026-02-08,Salem,Headphones,Accessories,1,1845.36,0.0,1845.36
+ORD0112,2026-03-18,Coimbatore,Monitor,Computers,3,12927.37,0.15,32964.79
+ORD0113,2026-03-13,Madurai,Headphones,Accessories,2,1733.2,0.1,3119.76
+ORD0114,2026-03-15,Chennai,Laptop,Computers,3,59436.77,0.1,160479.28
+ORD0115,2026-01-31,Chennai,Mobile Phone,Mobiles,3,20561.18,0.0,61683.53
+ORD0116,2026-02-07,Madurai,Laptop,Computers,4,69253.25,0.1,249311.72
+ORD0117,2026-02-24,Coimbatore,Mobile Phone,Mobiles,2,20326.56,0.0,40653.12
+ORD0118,2026-03-11,Trichy,Mouse,Accessories,5,685.37,0.0,3426.87
+ORD0119,2026-02-04,Trichy,Monitor,Computers,4,12338.13,0.0,49352.53
+ORD0120,2026-02-07,Salem,Headphones,Accessories,2,1678.95,0.0,3357.9
+ORD0121,2026-02-20,Trichy,Mouse,Accessories,5,694.08,0.15,2949.84
+ORD0122,2026-03-17,Trichy,Headphones,Accessories,1,1761.33,0.0,1761.33
+ORD0123,2026-02-12,Madurai,Headphones,Accessories,3,1674.24,0.0,5022.73
+ORD0124,2026-01-18,Coimbatore,Laptop,Computers,5,61527.08,0.0,307635.4
+ORD0125,2026-02-14,Salem,Keyboard,Accessories,4,1100.19,0.0,4400.75
+ORD0126,2026-03-13,Trichy,Keyboard,Accessories,5,1235.8,0.05,5870.03
+ORD0127,2026-02-02,Salem,Laptop,Computers,4,65513.86,0.0,262055.43
+ORD0128,2026-02-03,Coimbatore,Headphones,Accessories,5,1896.71,0.1,8535.18
+ORD0129,2026-02-22,Coimbatore,Mouse,Accessories,2,695.54,0.0,1391.07
+ORD0130,2026-03-31,Salem,Headphones,Accessories,3,1657.79,0.0,4973.38
+ORD0131,2026-01-16,Madurai,Keyboard,Accessories,2,1161.33,0.0,2322.65
+ORD0132,2026-01-13,Coimbatore,Mouse,Accessories,1,643.27,0.0,643.27
+ORD0133,2026-01-26,Trichy,Laptop,Computers,3,67639.44,0.05,192772.39
+ORD0134,2026-02-28,Salem,Keyboard,Accessories,5,1194.6,0.1,5375.71
+ORD0135,2026-03-28,Chennai,Monitor,Computers,2,12676.81,0.1,22818.26
+ORD0136,2026-03-28,Trichy,Monitor,Computers,1,11856.21,0.05,11263.4
+ORD0137,2026-03-30,Salem,Mouse,Accessories,1,622.47,0.1,560.22
+ORD0138,2026-02-15,Trichy,Mobile Phone,Mobiles,4,20345.03,0.0,81380.11
+ORD0139,2026-03-30,Madurai,Headphones,Accessories,5,1787.39,0.15,7596.41
+ORD0140,2026-02-18,Salem,Monitor,Computers,3,11003.57,0.05,31360.16
+ORD0141,2026-03-16,Salem,Mouse,Accessories,3,589.81,0.0,1769.42
+ORD0142,2026-03-01,Trichy,Laptop,Computers,1,67278.97,0.1,60551.08
+ORD0143,2026-03-08,Salem,Mouse,Accessories,4,689.11,0.0,2756.45
+ORD0144,2026-03-27,Coimbatore,Keyboard,Accessories,2,1285.95,0.0,2571.9
+ORD0145,2026-01-03,Trichy,Keyboard,Accessories,3,1176.33,0.1,3176.08
+ORD0146,2026-03-12,Salem,Mobile Phone,Mobiles,4,23552.24,0.0,94208.95
+ORD0147,2026-02-23,Coimbatore,Mobile Phone,Mobiles,4,21546.54,0.0,86186.15
+ORD0148,2026-02-10,Trichy,Mobile Phone,Mobiles,5,20173.17,0.0,100865.86
+ORD0149,2026-03-31,Coimbatore,Monitor,Computers,3,11511.27,0.0,34533.81
+ORD0150,2026-03-08,Coimbatore,Keyboard,Accessories,1,1319.42,0.1,1187.48
